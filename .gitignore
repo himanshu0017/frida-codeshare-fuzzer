@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Frida cache / shim workspace
+.cache/
+_shim_workspace/
+~/.cache/frida_fuzzer/
+
+# Node (for frida-objc-bridge install)
+node_modules/
+package-lock.json
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
